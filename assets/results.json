@@ -1,0 +1,362 @@
+[
+  {
+    "scene": "initial",
+    "ordinary_successes": 4,
+    "assisted_successes": 3,
+    "pairs": 15,
+    "paired_outcomes": {
+      "accept": 2,
+      "ease": 9,
+      "harden": 1,
+      "discard": 3
+    },
+    "original_rule_direction": "ease",
+    "pair_details": [
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": false,
+        "direction": "discard"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": false,
+        "direction": "discard"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": false,
+        "direction": "discard"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      }
+    ]
+  },
+  {
+    "scene": "edit_01",
+    "ordinary_successes": 13,
+    "assisted_successes": 14,
+    "pairs": 15,
+    "paired_outcomes": {
+      "accept": 1,
+      "ease": 1,
+      "harden": 13,
+      "discard": 0
+    },
+    "original_rule_direction": "harden",
+    "pair_details": [
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 33,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 33,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 33,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 33,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      }
+    ]
+  },
+  {
+    "scene": "edit_11",
+    "ordinary_successes": 5,
+    "assisted_successes": 9,
+    "pairs": 15,
+    "paired_outcomes": {
+      "accept": 5,
+      "ease": 5,
+      "harden": 4,
+      "discard": 1
+    },
+    "original_rule_direction": "accept",
+    "pair_details": [
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_01_20261021",
+        "seed": 33,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_02_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": true,
+        "direction": "accept"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 22,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_03_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 11,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_04_20261021",
+        "seed": 33,
+        "ordinary_success": true,
+        "assisted_success": true,
+        "direction": "harden"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 11,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 22,
+        "ordinary_success": true,
+        "assisted_success": false,
+        "direction": "discard"
+      },
+      {
+        "episode": "PAGEN_CODEX_H01_20261201_05_20261021",
+        "seed": 33,
+        "ordinary_success": false,
+        "assisted_success": false,
+        "direction": "ease"
+      }
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "episode": "episode_001_seed_22",
+  "same_episode_fields": [
+    "instruction",
+    "object_category",
+    "target_owner",
+    "target_center",
+    "target_bounds",
+    "start_position",
+    "start_rotation_xyzw",
+    "start_region",
+    "goal_viewpoints",
+    "goal_viewpoint",
+    "goal_rotation_xyzw",
+    "goal_radius_m",
+    "goal_region",
+    "agent",
+    "room_regions",
+    "max_steps",
+    "evaluation_protocol",
+    "_policy_seed"
+  ],
+  "same_policy_fields": [
+    "model_path",
+    "adapter_path",
+    "source_hashes",
+    "sampling",
+    "rng_scope"
+  ],
+  "start_position": [
+    0.5625,
+    0.05000000447034836,
+    -3.0
+  ],
+  "seed": 22,
+  "assistance": "The target is in the reading lounge. It is near the coffee table.",
+  "conditions": [
+    {
+      "stage": "initial",
+      "condition": "ordinary",
+      "success": false,
+      "distance_to_goal": 1.0749073028564453,
+      "steps": 207
+    },
+    {
+      "stage": "initial",
+      "condition": "assisted",
+      "success": false,
+      "distance_to_goal": 2.532729148864746,
+      "steps": 311
+    },
+    {
+      "stage": "edit_01",
+      "condition": "ordinary",
+      "success": true,
+      "distance_to_goal": 0.6270921230316162,
+      "steps": 295
+    },
+    {
+      "stage": "edit_01",
+      "condition": "assisted",
+      "success": true,
+      "distance_to_goal": 0.4362965524196625,
+      "steps": 278
+    },
+    {
+      "stage": "edit_11",
+      "condition": "ordinary",
+      "success": false,
+      "distance_to_goal": 1.8320235013961792,
+      "steps": 108
+    },
+    {
+      "stage": "edit_11",
+      "condition": "assisted",
+      "success": true,
+      "distance_to_goal": 0.2192658632993698,
+      "steps": 178
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "duration": "39.000000",
+    "codec": "h264",
+    "rows": [
+      "ordinary",
+      "assisted"
+    ],
+    "columns": [
+      "initial",
+      "edit_01",
+      "edit_11"
+    ],
+    "fps": 8,
+    "playback_encodings": {
+      "primary": "VP9 WebM",
+      "fallback": "H264 Constrained Baseline MP4",
+      "encoded_fps": 24,
+      "action_frames_per_second": 8,
+      "note": "Repeated display frames only; original sequence and39-second timing unchanged."
+    }
+  }
+}

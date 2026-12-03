@@ -1,0 +1,212 @@
+{
+  "requested_approximate_successes": {
+    "ordinary": 7,
+    "assisted": 13,
+    "pairs": 15
+  },
+  "protocol": "LongNav-R1; same5starts x3seeds, fixed target/views/hints/criterion; tuning results, not held-out generalization probabilities.",
+  "completed_evaluations": [
+    {
+      "round": "initial",
+      "ordinary_successes": 4,
+      "assisted_successes": 3,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 2,
+        "ease": 9,
+        "harden": 1,
+        "discard": 3
+      }
+    },
+    {
+      "round": "edit_01",
+      "ordinary_successes": 13,
+      "assisted_successes": 14,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 1,
+        "ease": 1,
+        "harden": 13,
+        "discard": 0
+      }
+    },
+    {
+      "round": "edit_02",
+      "ordinary_successes": 3,
+      "assisted_successes": 4,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 3,
+        "ease": 9,
+        "harden": 1,
+        "discard": 2
+      }
+    },
+    {
+      "round": "edit_03",
+      "ordinary_successes": 9,
+      "assisted_successes": 11,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 3,
+        "ease": 3,
+        "harden": 8,
+        "discard": 1
+      }
+    },
+    {
+      "round": "edit_04",
+      "ordinary_successes": 13,
+      "assisted_successes": 12,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 2,
+        "ease": 0,
+        "harden": 10,
+        "discard": 3
+      }
+    },
+    {
+      "round": "edit_05",
+      "ordinary_successes": 11,
+      "assisted_successes": 8,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 2,
+        "ease": 2,
+        "harden": 6,
+        "discard": 5
+      }
+    },
+    {
+      "round": "edit_06",
+      "ordinary_successes": 11,
+      "assisted_successes": 12,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 3,
+        "ease": 1,
+        "harden": 9,
+        "discard": 2
+      }
+    },
+    {
+      "round": "edit_07",
+      "ordinary_successes": 5,
+      "assisted_successes": 0,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 0,
+        "ease": 10,
+        "harden": 0,
+        "discard": 5
+      }
+    },
+    {
+      "round": "edit_10",
+      "ordinary_successes": 11,
+      "assisted_successes": 12,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 2,
+        "ease": 2,
+        "harden": 10,
+        "discard": 1
+      }
+    },
+    {
+      "round": "edit_11",
+      "ordinary_successes": 5,
+      "assisted_successes": 9,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 5,
+        "ease": 5,
+        "harden": 4,
+        "discard": 1
+      }
+    },
+    {
+      "round": "edit_12",
+      "ordinary_successes": 2,
+      "assisted_successes": 2,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 0,
+        "ease": 13,
+        "harden": 2,
+        "discard": 0
+      }
+    },
+    {
+      "round": "edit_13",
+      "ordinary_successes": 11,
+      "assisted_successes": 12,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 3,
+        "ease": 1,
+        "harden": 9,
+        "discard": 2
+      }
+    },
+    {
+      "round": "edit_14",
+      "ordinary_successes": 9,
+      "assisted_successes": 9,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 3,
+        "ease": 3,
+        "harden": 6,
+        "discard": 3
+      }
+    },
+    {
+      "round": "edit_15",
+      "ordinary_successes": 10,
+      "assisted_successes": 10,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 1,
+        "ease": 4,
+        "harden": 9,
+        "discard": 1
+      }
+    },
+    {
+      "round": "edit_16",
+      "ordinary_successes": 9,
+      "assisted_successes": 7,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 1,
+        "ease": 5,
+        "harden": 6,
+        "discard": 3
+      }
+    },
+    {
+      "round": "edit_17",
+      "ordinary_successes": 12,
+      "assisted_successes": 11,
+      "pairs": 15,
+      "outcome_counts": {
+        "accept": 2,
+        "ease": 1,
+        "harden": 9,
+        "discard": 3
+      }
+    }
+  ],
+  "rejected_before_policy_evaluation": [
+    {
+      "round": "edit_08",
+      "reason": "native composite member alias scope audit failed; preserved attempt"
+    },
+    {
+      "round": "edit_09",
+      "reason": "Habitat frozen start-to-goal connectivity failed; preserved attempt"
+    }
+  ]
+}
